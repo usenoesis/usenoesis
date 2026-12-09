@@ -4,10 +4,10 @@
 
 ### A product studio building focused software for **data**, **geo**, **developer tools** and **cloud**.
 
-[![Website](https://img.shields.io/badge/Website-noesis--site.vercel.app-3B82F6?style=for-the-badge&logo=vercel&logoColor=white)](https://noesis-site.vercel.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-use--noesis-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/use-noesis/)
-[![X](https://img.shields.io/badge/X-@UseNoesis-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/UseNoesis/)
-[![Instagram](https://img.shields.io/badge/Instagram-noesis.18-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/noesis.18/)
+[![Website](https://img.shields.io/badge/%20-3B82F6?style=for-the-badge&logo=vercel&logoColor=white)](https://noesis-site.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/%20-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/use-noesis/)
+[![X](https://img.shields.io/badge/%20-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/UseNoesis/)
+[![Instagram](https://img.shields.io/badge/%20-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/noesis.18/)
 
 </div>
 
@@ -50,7 +50,7 @@ uvx noesis-lineage --help
 
 ## 📬 Get in touch
 
-For partnerships, feedback or early access, write to **[usenoesis@gmail.com](mailto:usenoesis@gmail.com)** or follow us on the links above.
+For partnerships, feedback or early access, write to **[usenoesis@gmail.com](mailto:usenoesis@gmail.com)**.
 
 <div align="center">
 
