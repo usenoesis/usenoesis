@@ -1,8 +1,8 @@
-# Hi, I'm YOUR NAME 👋
+# Hi, We are Team Noesis 👋
 
 **Building Noesis: clarity, built.** I make focused software for data, geo, developer tools and cloud.
 
-## What I'm working on
+## What We're working on
 
 | Product | Status | What it does |
 |---|---|---|
